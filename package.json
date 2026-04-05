@@ -1,0 +1,24 @@
+{
+  "name": "keeper-drift-template",
+  "version": "0.1.0",
+  "description": "Delta-neutral funding rate keeper for Drift, powered by Yogi Signal API",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --loader ts-node/esm src/main.ts",
+    "build": "tsc",
+    "start:built": "node dist/main.js"
+  },
+  "dependencies": {
+    "@drift-labs/sdk": "2.120.0-beta.1",
+    "@solana/web3.js": "^1.98.0",
+    "bn.js": "^5.2.1",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.6",
+    "@types/node": "^22.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.0"
+  }
+}
